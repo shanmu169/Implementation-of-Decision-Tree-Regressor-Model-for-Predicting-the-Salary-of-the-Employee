@@ -67,6 +67,7 @@ print("Predicted Salary:", predicted_salary[0])
 ```
 
 ## Output:
+<img width="1797" height="621" alt="image" src="https://github.com/user-attachments/assets/343709e1-7466-4dfa-bf04-54daf746532c" />
 
 ## Result:
 Thus the program to implement the Decision Tree Regressor Model for Predicting the Salary of the Employee is written and verified using python programming.
